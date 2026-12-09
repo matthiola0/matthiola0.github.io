@@ -130,7 +130,7 @@ const data = [
     dateLabel: 'Fall 2022',
     desc:
       'A two-person Bomberman-style game in C++ and Allegro 5 where players claim tiles with explosions. '
-      + 'I wrote most of it, including a stronger AI that uses BFS to chase the player and clear blocking stones.',
+      + 'I wrote most of it, including a stronger AI that uses BFS to chase the player along the shortest path.',
   },
 ];
 

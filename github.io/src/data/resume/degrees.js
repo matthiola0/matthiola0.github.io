@@ -7,7 +7,7 @@ const degrees = [
   },
   {
     school: 'National Tsing Hua University',
-    degree: 'B.S. in Interdisciplinary Program of Science',
+    degree: 'B.S. in Interdisciplinary Program of Sciences',
     link: 'https://www.nthu.edu.tw',
     year: 2025,
   },
